@@ -1,0 +1,1690 @@
+Yes. Since you’re using Cursor, the best approach is to give it a **single detailed product/engineering prompt** that defines the business, UX, pages, booking flow, pricing, content, design, SEO, and technical requirements.
+
+One important change from our earlier discussion: the website should **not pretend that booking is automatically confirmed after the customer submits a form**. It should clearly say that availability is confirmed manually via WhatsApp/email, then you send bank details for the advance payment, and the reservation is confirmed after you receive the receipt.
+
+Use the prompt below directly in Cursor.
+
+# Build a Production-Ready Website for a Sri Lankan Fishing & Cultural Tourism Business
+
+## 1. Project Overview
+
+Build a modern, premium, trustworthy tourism website for a small-group authentic fishing and cultural tourism experience based in Beruwala, Sri Lanka.
+
+Business concept:
+
+"Catch • Cook • Discover Beruwala"
+
+The business offers foreign tourists an authentic experience of Sri Lankan fishing culture rather than a standard sightseeing tour.
+
+The core experience combines:
+
+* Visiting the early-morning Beruwala fish market
+* Visiting/exploring the fishing harbour
+* Going out to sea on a local fishing boat
+* Learning about Sri Lankan fishermen and their lifestyle
+* Participating in fishing
+* Catching fish where possible
+* Returning and preparing/cooking a fresh seafood meal
+* Eating a freshly prepared Sri Lankan meal
+* Visiting a traditional boat-building/boat yard
+* Visiting/exploring Beruwala Lighthouse or another suitable coastal viewpoint
+* Experiencing the local coastal area
+* Optional sunset experience depending on the selected package, weather and operating conditions
+
+The business is operated by a local Beruwala resident who has strong knowledge of the area, English communication skills, software/technical skills, and direct relationships with local boat owners, fishermen and other local people.
+
+The business will initially operate with rented boats rather than purchasing its own boat.
+
+The target audience is mainly international visitors from:
+
+* Germany
+* United Kingdom
+* United States
+* France
+* Netherlands
+* Australia
+* Other European and English-speaking countries
+
+Primary target audience:
+
+* Couples
+* Solo travelers
+* Families
+* Food travelers
+* Adventure travelers
+* Cultural travelers
+* Travelers looking for authentic local experiences
+* Travelers staying around Beruwala, Bentota, Aluthgama, Kalutara and nearby coastal areas
+
+The business should be positioned as an authentic local experience, not as a generic fishing charter.
+
+Core positioning:
+
+"A Day With a Sri Lankan Fisherman"
+
+Alternative brand phrase:
+
+"Catch • Cook • Discover Beruwala"
+
+---
+
+# 2. Main Website Goal
+
+The main goal of the website is:
+
+1. Explain the experience clearly
+2. Build trust
+3. Show the authenticity of the experience
+4. Display the available packages and prices
+5. Allow visitors to submit a booking request
+6. Allow visitors to contact the business through WhatsApp
+7. Allow visitors to contact the business through email
+8. Explain the manual booking and payment process
+9. Collect the information required to organize a tour
+10. Encourage international tourists to contact/book
+11. Make the site highly SEO-friendly
+12. Make the website optimized for mobile devices
+13. Make the website visually attractive enough for international tourists
+14. Make it easy to expand the business later
+
+There is NO online payment gateway initially.
+
+Do not integrate Stripe, PayPal, card payments, bank APIs, or payment gateways.
+
+The payment process is manual.
+
+---
+
+# 3. Booking and Payment Flow
+
+The booking workflow is extremely important.
+
+The customer must understand that this is a request-based reservation system.
+
+## Booking process
+
+STEP 1:
+Customer selects a package.
+
+STEP 2:
+Customer clicks "Book This Experience".
+
+STEP 3:
+Customer enters:
+
+* Full name
+* Email
+* WhatsApp number
+* Country
+* Preferred date
+* Number of guests
+* Selected package
+* Hotel/accommodation name
+* Special requests
+* Dietary requirements
+* Preferred pickup location
+* Message
+
+STEP 4:
+After submitting the booking request:
+
+Display a confirmation screen saying approximately:
+
+"Thank you for your booking request."
+
+"Your date is not confirmed yet."
+
+"We will contact you via WhatsApp or email to confirm availability and finalize your reservation."
+
+Then provide:
+
+* WhatsApp button
+* Email button
+
+STEP 5:
+The business owner manually contacts the customer.
+
+STEP 6:
+Once availability is confirmed, the business sends bank details via WhatsApp/email.
+
+STEP 7:
+Customer makes the agreed advance payment.
+
+STEP 8:
+Customer sends the payment receipt/screenshot via WhatsApp.
+
+STEP 9:
+Business manually verifies the payment.
+
+STEP 10:
+Business confirms the reservation.
+
+STEP 11:
+The remaining balance is paid after the tour.
+
+Clearly communicate:
+
+"An advance payment is required to secure your booking. The remaining balance can be paid after the experience."
+
+Do not use the phrase "instant booking".
+
+Use language such as:
+
+"Booking Request"
+
+"Availability Confirmation"
+
+"Advance Payment"
+
+"Reservation Confirmed"
+
+---
+
+# 4. Booking Policy
+
+Create a clear booking policy section.
+
+Initial policy structure:
+
+* Booking requests are subject to availability.
+* The reservation is only confirmed after availability is confirmed by the team.
+* An advance payment is required to secure the reservation.
+* Bank transfer details will be provided after availability confirmation.
+* Customers should send the payment receipt via WhatsApp.
+* Remaining balance is paid after the experience.
+* Fishing is subject to weather and sea conditions.
+* The exact catch cannot be guaranteed.
+* The experience may be modified or cancelled for safety reasons.
+* The business reserves the right to change the route or activity based on weather, sea conditions, safety or operational requirements.
+* Customers must follow the instructions of the skipper and guide.
+* The business will clearly communicate applicable cancellation/refund terms.
+
+Important:
+Do not invent exact cancellation percentages or legal claims unless they are explicitly configured later.
+
+Use placeholder policy values where necessary.
+
+---
+
+# 5. IMPORTANT SAFETY / LEGAL CONTENT
+
+Do not make unrealistic safety or licensing claims.
+
+Do not say:
+
+"100% safe"
+
+"Guaranteed catch"
+
+"Guaranteed weather"
+
+"Fully licensed"
+
+unless the owner later adds verified information.
+
+Use careful language.
+
+Example:
+
+"All boat activities are operated subject to applicable local requirements, weather conditions and safety considerations."
+
+Create a reusable "Safety & Conditions" section.
+
+Include:
+
+* Life jackets
+* Experienced skipper
+* Weather-dependent operation
+* Fishing is not guaranteed
+* Route can change based on conditions
+* Guests must follow crew instructions
+* Suitable clothing recommendations
+* Sun protection
+* Motion sickness consideration
+
+Make this content editable.
+
+---
+
+# 6. Packages
+
+Create exactly 3 initial packages.
+
+Use a clean comparison layout.
+
+The pricing must be configured as editable constants/configuration.
+
+Do NOT hardcode prices across multiple components.
+
+Create one centralized package data structure.
+
+Initial package concept:
+
+## PACKAGE 1 — Fisherman Experience
+
+Position this as the entry-level package.
+
+Example inclusions:
+
+* Meet local fishermen
+* Beruwala fishing area
+* Coastal fishing experience
+* Fishing activity
+* Local storytelling
+* Basic local experience
+* Approximate duration
+
+This should be the most affordable option.
+
+---
+
+## PACKAGE 2 — Catch & Cook
+
+This is the PRIMARY / MOST POPULAR package.
+
+Include:
+
+* Beruwala fish market experience
+* Fishing harbour
+* Local fishing boat experience
+* Fishing activity
+* Learn traditional/local fishing practices
+* Opportunity to catch fish
+* Fresh seafood preparation
+* Sri Lankan seafood meal
+* Local guide
+* Cultural storytelling
+
+Visually mark this package as:
+
+"Most Popular"
+
+---
+
+## PACKAGE 3 — Complete Beruwala Experience
+
+Premium package.
+
+Include:
+
+* Early morning fish market
+* Fishing harbour
+* Coastal fishing experience
+* Fishing activity
+* Fisherman lifestyle experience
+* Fresh seafood meal
+* Boat yard / boat-building experience
+* Beruwala Lighthouse / coastal sightseeing where available
+* Local cultural exploration
+* Sunset/coastal experience depending on timing and conditions
+* Local guide
+
+Visually mark:
+
+"Best Value"
+
+All prices must be editable.
+
+Do not invent final prices.
+
+Set placeholder pricing values in one configuration file, clearly marked for replacement by the business owner.
+
+---
+
+# 7. Homepage Structure
+
+Create a visually strong homepage.
+
+## Section 1 — Hero
+
+Full-width high-quality coastal/fishing image/video background.
+
+Headline:
+
+"Catch. Cook. Discover Beruwala."
+
+Subheadline:
+
+"Experience Sri Lanka through the eyes of a local fisherman."
+
+Supporting copy:
+
+"Fish the waters of Beruwala, meet local fishermen, discover the morning fish market, taste a fresh Sri Lankan seafood meal and experience the coastal life beyond the usual tourist trail."
+
+Primary CTA:
+
+"Explore Experiences"
+
+Secondary CTA:
+
+"Book on WhatsApp"
+
+Third optional CTA:
+
+"Request a Booking"
+
+Do NOT overload the hero.
+
+---
+
+# 8. Homepage Section — Why This Experience?
+
+Create 4–6 feature cards:
+
+🎣 Fish With Local Fishermen
+
+🐟 Catch Your Own Lunch
+
+🍛 Taste Fresh Sri Lankan Seafood
+
+🛶 Discover Traditional Fishing Culture
+
+🧺 Explore Beruwala Fish Market
+
+🌅 Experience the Coast
+
+Use elegant icons and animations.
+
+---
+
+# 9. Homepage Section — How It Works
+
+Create a simple 4-step visual timeline:
+
+1. Choose Your Experience
+2. Request Your Date
+3. Confirm Availability + Pay Advance
+4. Meet Us in Beruwala and Enjoy the Experience
+
+Include a note:
+
+"Your booking is confirmed manually after availability is checked."
+
+---
+
+# 10. Homepage Section — The Experience
+
+Create an interactive visual journey:
+
+Morning Fish Market
+
+↓
+
+Fishing Harbour
+
+↓
+
+Local Fishing Boat
+
+↓
+
+Fishing
+
+↓
+
+Catch
+
+↓
+
+Fresh Seafood Preparation
+
+↓
+
+Sri Lankan Meal
+
+↓
+
+Boat Yard / Coastal Exploration
+
+↓
+
+Sunset
+
+Use timeline cards.
+
+---
+
+# 11. Homepage Section — About Beruwala
+
+Explain Beruwala briefly.
+
+Position it as:
+
+* Historic coastal town
+* Fishing culture
+* Fishing harbour
+* Fish market
+* Boat-building tradition
+* Coastal scenery
+* Local communities
+
+Do not fabricate historical facts.
+
+Keep factual details editable.
+
+---
+
+# 12. Homepage Section — About Your Guide
+
+Create a founder/guide section.
+
+Use placeholder content initially.
+
+Headline:
+
+"Your Local Host"
+
+Example concept:
+
+"This experience is hosted by a local Beruwala resident who grew up around the area and knows the local fishing community, harbour, fish market, boat yards and coastal sights."
+
+Add:
+
+* Local knowledge
+* English-speaking host
+* Small groups
+* Authentic local connections
+* Personal experience
+
+Do not claim professional qualifications that have not been provided.
+
+Use a placeholder image for now.
+
+---
+
+# 13. Homepage Section — Packages Preview
+
+Show the 3 packages.
+
+Each card should include:
+
+* Package name
+* Short description
+* Duration
+* Price
+* Group size
+* Main inclusions
+* CTA
+
+Buttons:
+
+"View Details"
+
+"Request Booking"
+
+Make the primary package visually stand out.
+
+---
+
+# 14. Homepage Section — Authenticity
+
+Create a section explaining:
+
+"This isn't a staged tourist show."
+
+Copy concept:
+
+"You're not just watching Sri Lankan fishing from the shore. You'll meet the people who live it, head out onto the water, learn how local fishermen work, and experience the journey from ocean to table."
+
+Avoid making unsupported claims such as "the only experience in Sri Lanka."
+
+---
+
+# 15. Homepage Section — Gallery
+
+Create a professional gallery grid.
+
+Categories:
+
+* Fishing
+* Fishermen
+* Fish Market
+* Seafood
+* Boats
+* Beruwala
+* Boat Yard
+* Lighthouse
+* Sunset
+
+Use placeholders if real photos are not yet available.
+
+The website should be designed so real images can easily be replaced later.
+
+---
+
+# 16. Homepage Section — Reviews
+
+Create a testimonial section.
+
+Since there are no real reviews initially:
+
+DO NOT fabricate reviews.
+
+Instead display an empty state:
+
+"Guest reviews coming soon."
+
+Or provide 2–3 clearly labeled example placeholders in development only.
+
+Once real reviews are available they should be added from verified guests.
+
+---
+
+# 17. FAQ Section
+
+Create a comprehensive FAQ.
+
+Questions:
+
+### Is fishing guaranteed?
+
+No. Fishing is subject to sea conditions, location, season and natural conditions.
+
+### What happens if the weather is bad?
+
+The team may change, postpone or cancel the experience depending on safety conditions.
+
+### Do I need fishing experience?
+
+No. Beginners are welcome.
+
+### How many people can join?
+
+Maximum group size should be configurable, initially designed around 2–6 guests.
+
+### Can children join?
+
+Make this configurable and do not provide unsupported age claims.
+
+### What do I need to bring?
+
+* Hat
+* Sunscreen
+* Comfortable clothes
+* Water
+* Sunglasses
+* Camera
+* Motion sickness medication if personally appropriate
+
+### How do I book?
+
+Explain the manual booking process.
+
+### Can I pay online?
+
+Initially, no online payment gateway.
+
+Explain the bank transfer + receipt via WhatsApp process.
+
+### When do I pay the remaining amount?
+
+After the experience, according to the selected booking terms.
+
+### Where do we meet?
+
+Beruwala, with exact meeting/pickup details confirmed manually.
+
+### What if I don't catch a fish?
+
+The experience is about fishing and local culture, not a guaranteed catch.
+
+---
+
+# 18. Booking Page
+
+Create a dedicated `/booking` page.
+
+Fields:
+
+* Package
+* Preferred Date
+* Number of Guests
+* Full Name
+* Email
+* WhatsApp Number
+* Country
+* Hotel / Accommodation
+* Pickup Location
+* Dietary Requirements
+* Special Requests
+* How did you hear about us?
+* Optional message
+
+Include consent checkbox:
+
+"I agree that my booking request is subject to availability and confirmation."
+
+Submit button:
+
+"Send Booking Request"
+
+After submission:
+
+Show booking reference number.
+
+Example:
+
+`BRW-2026-0001`
+
+The reference number should be generated programmatically.
+
+Then show:
+
+"Your booking request has been received."
+
+"Your reservation is NOT confirmed yet."
+
+"Please contact us on WhatsApp so we can confirm availability and provide advance payment instructions."
+
+Buttons:
+
+"Continue on WhatsApp"
+
+"Send Email"
+
+---
+
+# 19. WhatsApp Integration
+
+This is critical.
+
+Create reusable WhatsApp CTA buttons throughout the site.
+
+Use a configurable WhatsApp number.
+
+Example configuration:
+
+WHATSAPP_NUMBER = "947XXXXXXXX"
+
+Do not expose any unnecessary secrets.
+
+When clicking WhatsApp from a package:
+
+Generate a pre-filled message such as:
+
+"Hello, I am interested in the [PACKAGE NAME] in Beruwala on [DATE] for [NUMBER] guests."
+
+On booking submission generate:
+
+"Hello, I submitted a booking request for the Beruwala Fisherman Experience. My booking reference is [REFERENCE]."
+
+Open WhatsApp using the standard `wa.me` format.
+
+---
+
+# 20. Email Contact
+
+Create a configurable business email:
+
+EMAIL = "[hello@yourdomain.com](mailto:hello@yourdomain.com)"
+
+Do not hardcode the current email if not known.
+
+Use:
+
+`mailto:`
+
+with a pre-filled subject.
+
+Example:
+
+"Beruwala Fisherman Experience Booking Request - BRW-XXXX"
+
+---
+
+# 21. Payment Instructions Page
+
+Create `/booking/payment-info`.
+
+This page should NOT expose bank account details publicly.
+
+Instead say:
+
+"After we confirm availability, we will send you our bank transfer details via WhatsApp or email."
+
+Then explain:
+
+1. Request your booking
+2. We confirm availability
+3. We send bank details
+4. You pay the agreed advance
+5. Send the receipt via WhatsApp
+6. We verify the payment
+7. Your reservation is confirmed
+8. Pay the remaining balance after the tour
+
+Do NOT put real bank details into the website source code.
+
+---
+
+# 22. Contact Page
+
+Include:
+
+* WhatsApp
+* Email
+* Location
+* Instagram
+* Facebook
+* TikTok
+* Google Maps link
+* Contact form
+
+Display:
+
+"Beruwala, Sri Lanka"
+
+Do not publish a private home address.
+
+---
+
+# 23. SEO
+
+SEO is extremely important because foreign tourists will search for experiences.
+
+Implement:
+
+Title ideas:
+
+"Beruwala Fisherman Experience | Catch, Cook & Discover Sri Lanka"
+
+Meta description:
+
+"Experience authentic Sri Lankan fishing culture in Beruwala. Fish with local fishermen, explore the fish market, enjoy fresh seafood and discover coastal Beruwala."
+
+Target keywords:
+
+* Beruwala fishing tour
+* Beruwala fishing experience
+* Sri Lanka fishing experience
+* Sri Lanka fisherman experience
+* things to do in Beruwala
+* things to do in Bentota
+* fishing in Beruwala
+* fishing tour near Bentota
+* authentic Sri Lanka experience
+* Sri Lanka seafood experience
+* Beruwala fish market
+* fishing experience Sri Lanka
+* cultural experiences Sri Lanka
+* local experiences Beruwala
+
+Do not keyword-stuff.
+
+Use natural SEO copy.
+
+---
+
+# 24. Structured Data
+
+Implement JSON-LD where appropriate.
+
+Potential schema:
+
+* LocalBusiness
+* TouristAttraction where appropriate
+* Product/Offer for packages
+* FAQPage
+* BreadcrumbList
+* WebSite
+
+Do not invent unsupported business information.
+
+---
+
+# 25. Technical SEO
+
+Implement:
+
+* Dynamic page titles
+* Meta descriptions
+* Open Graph tags
+* Twitter/X card metadata
+* Canonical URLs
+* Sitemap
+* robots.txt
+* Semantic HTML
+* Alt text
+* Image optimization
+* Fast page loading
+* Mobile-first responsive layout
+
+---
+
+# 26. International Tourism UX
+
+The site is primarily designed for foreigners.
+
+Therefore:
+
+* English is the primary language
+* Very clear English
+* Avoid local slang
+* Avoid excessive text
+* Use strong imagery
+* Use USD pricing initially with LKR optionally shown
+* Make WhatsApp highly visible
+* Show location clearly
+* Explain what's included
+* Explain booking process clearly
+* Explain weather dependency clearly
+
+Later architecture should allow adding:
+
+* German
+* French
+* Dutch
+
+Do not build translations unless requested.
+
+---
+
+# 27. Trust Elements
+
+Create trust sections for:
+
+* Local host
+* Local fisherman
+* Small group size
+* Transparent pricing
+* Manual confirmation
+* Safety-focused operation
+* Authentic local experience
+* Easy WhatsApp communication
+
+Do not create fake trust badges.
+
+Do not show "500+ happy customers" or similar numbers unless provided by the owner.
+
+---
+
+# 28. Design Direction
+
+The website should feel:
+
+* Premium
+* Authentic
+* Coastal
+* Warm
+* Natural
+* Modern
+* Minimal
+* Trustworthy
+
+Avoid:
+
+* Generic travel-template appearance
+* Excessive gradients
+* Cheap-looking UI
+* Too many animations
+* Corporate SaaS design
+* Too many colors
+
+Suggested design palette:
+
+* Deep ocean blue
+* Sand/beige
+* Off-white
+* Natural green
+* Dark charcoal
+* Small accent color inspired by Sri Lankan coastal sunsets
+
+Typography:
+
+Use a strong modern sans-serif for body text.
+
+Use a complementary display font sparingly for headings.
+
+Design inspiration:
+
+Premium boutique travel website + authentic Sri Lankan coastal culture.
+
+---
+
+# 29. Responsive Design
+
+The site must be excellent on:
+
+* Mobile
+* Tablet
+* Laptop
+* Large desktop
+
+Mobile is extremely important.
+
+The booking flow must be comfortable on mobile.
+
+WhatsApp CTA should remain highly visible on mobile.
+
+Consider a sticky bottom mobile CTA:
+
+"Book / WhatsApp"
+
+---
+
+# 30. Animations
+
+Use subtle animations only:
+
+* Fade-in sections
+* Image hover
+* Card hover
+* Smooth scrolling
+* Timeline animation
+* Button transitions
+
+Do not create heavy animations that reduce performance.
+
+---
+
+# 31. Accessibility
+
+Implement:
+
+* Semantic HTML
+* Proper heading hierarchy
+* Keyboard navigation
+* Focus states
+* Accessible forms
+* Labels for all fields
+* Error messages
+* Sufficient color contrast
+* Alt text
+* Reduced-motion support
+
+---
+
+# 32. Performance
+
+Target excellent Lighthouse scores.
+
+Implement:
+
+* Next/Image or equivalent image optimization
+* Lazy loading
+* Code splitting where appropriate
+* Minimal client-side JavaScript
+* Avoid unnecessary dependencies
+* Compress assets
+* Optimize fonts
+
+---
+
+# 33. Recommended Tech Stack
+
+Use a modern production stack.
+
+Preferred:
+
+* Next.js
+* TypeScript
+* Tailwind CSS
+* React
+* Modern component architecture
+
+Use a simple architecture suitable for deployment to Vercel.
+
+Possible structure:
+
+/app
+/page.tsx
+/experiences
+/experiences/[slug]
+/booking
+/contact
+/about
+/faq
+/booking-process
+/privacy
+/terms
+
+/components
+Hero
+Header
+Footer
+ExperienceCard
+PackageCard
+BookingForm
+WhatsAppButton
+Timeline
+Gallery
+FAQ
+TestimonialSection
+ContactSection
+TrustSection
+SafetySection
+
+/data
+packages.ts
+site.ts
+faq.ts
+
+/lib
+whatsapp.ts
+booking.ts
+utils.ts
+
+---
+
+# 34. Central Configuration
+
+Create a central configuration object.
+
+Example concept:
+
+siteConfig = {
+name,
+tagline,
+description,
+location,
+whatsapp,
+email,
+instagram,
+facebook,
+tiktok,
+googleMaps,
+currency,
+}
+
+packages = [
+{
+id,
+name,
+slug,
+description,
+price,
+duration,
+maxGuests,
+popular,
+features,
+}
+]
+
+Do not duplicate package information throughout components.
+
+---
+
+# 35. Booking Data
+
+Initially, do not create a complex backend unless necessary.
+
+Build the booking form so it can easily connect later to:
+
+* Supabase
+* Firebase
+* PostgreSQL
+* Email service
+* CRM
+
+For the initial MVP, use either:
+
+1. Form submission through a simple endpoint that sends an email
+   OR
+2. A lightweight API route
+
+The code should isolate booking submission logic so it can later be replaced.
+
+Do not require authentication for customers.
+
+---
+
+# 36. Admin / Future Expansion
+
+Do not build a complete admin dashboard initially.
+
+But structure the code so later we can add:
+
+* Booking dashboard
+* Calendar
+* Availability management
+* Customer database
+* Booking status
+* Payment status
+* Package management
+* Customer messages
+* Reviews
+* Analytics
+
+Possible booking statuses:
+
+`PENDING`
+
+`AVAILABILITY_CONFIRMED`
+
+`ADVANCE_PAYMENT_REQUESTED`
+
+`PAYMENT_RECEIVED`
+
+`CONFIRMED`
+
+`COMPLETED`
+
+`CANCELLED`
+
+---
+
+# 37. Booking UX
+
+When user presses "Book":
+
+Show a package summary.
+
+Example:
+
+PACKAGE:
+Catch & Cook
+
+DATE:
+12 January 2027
+
+GUESTS:
+4
+
+Then booking form.
+
+After submission:
+
+Show:
+
+### Booking Request Received
+
+Reference:
+BRW-2027-0001
+
+"We'll contact you shortly via WhatsApp or email to confirm availability."
+
+Then CTA:
+
+"Chat With Us on WhatsApp"
+
+"Email Us"
+
+---
+
+# 38. Weather Consideration
+
+This business is strongly dependent on:
+
+* Weather
+* Sea conditions
+* Fishing conditions
+
+Create a visible note on booking pages:
+
+"Fishing trips operate subject to suitable weather and sea conditions. For safety reasons, the itinerary may be changed, postponed or cancelled."
+
+Do not add a fake live weather widget unless it is actually integrated.
+
+---
+
+# 39. Food / Dietary Requirements
+
+Booking form must include:
+
+Dietary requirements:
+
+* No restrictions
+* Vegetarian
+* No seafood
+* Allergy
+* Other
+
+If user selects other, show text field.
+
+Do not claim that every dietary requirement can be accommodated.
+
+Use language:
+
+"Please tell us about any dietary requirements in advance and we will let you know what can be accommodated."
+
+---
+
+# 40. Gallery Placeholder System
+
+Create a simple image data structure so photos can later be added.
+
+Example:
+
+galleryImages = [
+{
+src,
+alt,
+category,
+title,
+}
+]
+
+Use high-quality placeholder images temporarily.
+
+Clearly structure the project so replacing them is easy.
+
+---
+
+# 41. Social Media
+
+Create social links.
+
+Platforms:
+
+* Instagram
+* TikTok
+* Facebook
+
+Display them in footer and contact sections.
+
+Later content strategy:
+
+* Fishing videos
+* Fisherman stories
+* Fish market mornings
+* Cooking
+* Boat yard
+* Beruwala sunset
+* Guest reactions
+
+---
+
+# 42. Conversion Optimization
+
+Primary CTA:
+
+"Book Your Experience"
+
+Secondary:
+
+"WhatsApp Us"
+
+Do not use too many competing CTA buttons.
+
+Throughout the page repeat strategically:
+
+"Check Availability"
+
+"Request a Booking"
+
+"WhatsApp Us"
+
+---
+
+# 43. Mobile Sticky CTA
+
+On mobile create a bottom sticky bar:
+
+[WhatsApp Us] [Request Booking]
+
+It should not block important content.
+
+---
+
+# 44. Footer
+
+Footer should include:
+
+Business name
+
+"Catch • Cook • Discover Beruwala"
+
+Beruwala, Sri Lanka
+
+WhatsApp
+
+Email
+
+Instagram
+
+TikTok
+
+Facebook
+
+Quick Links:
+
+* Home
+* Experiences
+* Booking
+* About
+* FAQ
+* Contact
+* Booking Process
+* Terms
+* Privacy
+
+---
+
+# 45. Privacy / Terms
+
+Create basic starter pages:
+
+`/privacy`
+
+`/terms`
+
+Do not invent country-specific legal wording.
+
+Use placeholders where legal review is required.
+
+Include:
+
+* Booking request handling
+* Contact information collection
+* WhatsApp communication
+* Email communication
+* Data storage
+* Cookies if used
+* External services
+* Cancellation terms
+
+Add a clear note in development comments that policies should be reviewed before production launch.
+
+---
+
+# 46. Analytics
+
+Prepare the site for:
+
+* Google Analytics
+* Google Search Console
+* Meta Pixel
+
+Do not include tracking IDs yet.
+
+Create configuration placeholders.
+
+Track events such as:
+
+* View package
+* Click WhatsApp
+* Click email
+* Start booking
+* Submit booking
+* View contact
+* Click phone
+
+---
+
+# 47. Lead Source Tracking
+
+Very important.
+
+Add a booking field:
+
+"How did you hear about us?"
+
+Options:
+
+* Google
+* Instagram
+* Facebook
+* TikTok
+* WhatsApp
+* Hotel
+* Tour Guide
+* GetYourGuide
+* Viator
+* Airbnb
+* Friend
+* Other
+
+Store this in booking data.
+
+This will help determine which marketing channel produces customers.
+
+---
+
+# 48. SEO Content Pages
+
+Prepare architecture for later pages:
+
+`/things-to-do-in-beruwala`
+
+`/fishing-in-beruwala`
+
+`/things-to-do-in-bentota`
+
+`/sri-lanka-fishing-experience`
+
+`/beruwala-fish-market`
+
+`/sri-lanka-fisherman-experience`
+
+Do not create dozens of low-quality pages now.
+
+Build 2–3 useful pages initially and add more later.
+
+---
+
+# 49. Business Story
+
+The website should communicate the following story:
+
+"This isn't a tour designed by a large travel company. It's a locally hosted experience built around Beruwala's fishing community, local knowledge and everyday coastal life."
+
+But do not make claims that cannot be verified.
+
+---
+
+# 50. Homepage Copy Direction
+
+Use human, emotional, experience-focused copy.
+
+Avoid corporate language such as:
+
+"We provide innovative tourism solutions."
+
+Instead use:
+
+"Wake up early. Walk through a real Sri Lankan fish market. Step onto a local fishing boat. Feel the ocean. Try your hand at fishing. Then sit down to a fresh seafood meal."
+
+This should feel like an experience someone wants to live.
+
+---
+
+# 51. IMPORTANT — Do Not Invent Facts
+
+The application must NOT invent:
+
+* Prices
+* Reviews
+* Customer numbers
+* Licences
+* Certifications
+* Safety statistics
+* Awards
+* Years of experience
+* Historical claims
+* Boat specifications
+* Fishing success rates
+* Exact fish species
+* Hotel partnerships
+* Tripadvisor ratings
+
+Use placeholders/configuration for unknown information.
+
+---
+
+# 52. Development Requirements
+
+First analyze the requirements.
+
+Then:
+
+1. Create the project structure
+2. Build the design system
+3. Build shared layout
+4. Build homepage
+5. Build package pages
+6. Build booking page
+7. Build booking confirmation page
+8. Build contact page
+9. Build FAQ
+10. Build legal pages
+11. Add SEO
+12. Add responsive design
+13. Add accessibility
+14. Add analytics placeholders
+15. Test all links
+16. Test all forms
+17. Test WhatsApp links
+18. Test email links
+19. Test mobile layout
+20. Run lint
+21. Run type checking
+22. Run production build
+
+---
+
+# 53. Quality Requirements
+
+Before finishing:
+
+* No broken links
+* No TypeScript errors
+* No console errors
+* No missing images
+* No layout overflow
+* No duplicate package data
+* Booking form validation works
+* WhatsApp pre-filled messages work
+* Email links work
+* Responsive design works
+* SEO metadata exists
+* Accessibility basics implemented
+* Production build succeeds
+
+---
+
+# 54. Important Business Constraint
+
+This is an early-stage tourism startup.
+
+Keep the implementation simple.
+
+Do not build:
+
+* Customer accounts
+* Complex dashboards
+* Online payment gateway
+* Complex inventory
+* Loyalty system
+* Multi-language CMS
+* Complicated booking engine
+
+until customer demand has been validated.
+
+The first goal is:
+
+"Get the first 10 paying foreign customers."
+
+The second goal:
+
+"Get 50 customers."
+
+The third:
+
+"Build a repeatable booking engine."
+
+---
+
+# 55. Final Design Goal
+
+When a German, British, American or French tourist opens the site, within 5 seconds they should understand:
+
+WHAT?
+
+"A fishing + food + cultural experience with Sri Lankan fishermen."
+
+WHERE?
+
+"Beruwala, Sri Lanka."
+
+WHY?
+
+"An authentic local experience."
+
+HOW?
+
+"Choose a package → request a date → confirm availability → pay advance → enjoy the experience."
+
+CTA?
+
+"Request a Booking" / "WhatsApp Us"
+
+---
+
+# 56. Build Order
+
+Implement in this order:
+
+PHASE 1:
+Foundation + design system
+
+PHASE 2:
+Homepage
+
+PHASE 3:
+Experiences/packages
+
+PHASE 4:
+Booking request flow
+
+PHASE 5:
+WhatsApp/email integration
+
+PHASE 6:
+About + Beruwala + FAQ
+
+PHASE 7:
+SEO
+
+PHASE 8:
+Mobile optimization
+
+PHASE 9:
+Analytics hooks
+
+PHASE 10:
+Testing and production polish
+
+---
+
+# 57. Cursor Instructions
+
+Act as:
+
+* Senior full-stack engineer
+* Senior UI/UX designer
+* SEO specialist
+* Conversion optimization specialist
+* Tourism website product designer
+
+Do not simply generate a generic tourism template.
+
+Design specifically for:
+
+BERUWALA + FISHING + LOCAL CULTURE + FOOD + AUTHENTIC EXPERIENCE.
+
+Before writing large amounts of code, inspect the existing project and determine whether the repository already contains a framework.
+
+If an existing framework exists, work with it instead of unnecessarily rebuilding the entire project.
+
+Keep components modular.
+
+Keep content/configuration separate from UI components.
+
+Keep all business variables editable.
+
+When a requirement is uncertain, create a clearly marked configuration value rather than inventing real business information.
+
+At the end:
+
+1. Explain the file structure.
+2. Explain how to run the project.
+3. Explain where to change prices.
+4. Explain where to change WhatsApp number.
+5. Explain where to change email.
+6. Explain where to replace photos.
+7. Explain where to edit packages.
+8. Explain where to edit booking policies.
+9. Explain how to deploy to Vercel.
+10. Identify any TODO items that require real business information.
+
+Build the website with production-quality code, but keep the architecture simple enough for a solo founder to maintain.
